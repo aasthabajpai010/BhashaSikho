@@ -6,6 +6,8 @@
 
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-bhashashikho.vercel.app-4f46e5?style=for-the-badge)](https://bhashashikho.vercel.app)
 [![Backend API](https://img.shields.io/badge/⚙️_Backend_API-Render-059669?style=for-the-badge)](https://bhashashikho-backend.onrender.com)
+[![Architecture](https://img.shields.io/badge/🏗️_Architecture-ARCHITECTURE.md-8b5cf6?style=for-the-badge)](./ARCHITECTURE.md)
+[![API Docs](https://img.shields.io/badge/📘_API_Docs-API_DOCUMENTATION.md-f59e0b?style=for-the-badge)](./API_DOCUMENTATION.md)
 
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
